@@ -7,8 +7,10 @@ Please take some time to either...
 * Share insights that you may have gained during the event
 * Post modifications to the content covered
 
+Share your information by reading the posting guidelines and [posting an issue here](https://github.com/jeremymccarty/UnrealEngineWorkshop/issues).
+
 ## If you did not attend the workshop
-Please take some time to dig through this content and utilize the notes in conjunction with the sample projects that have been provided.
+Please take some time to dig through [this content](https://github.com/jeremymccarty/UnrealEngineWorkshop/issues) and utilize the notes in conjunction with the sample projects that have been provided.
 
 ## Questions or comments?
 Feel free to contact me via email at jeremymmccarty@gmail.com
