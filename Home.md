@@ -10,7 +10,7 @@ Please take some time to either...
 Share your information by reading the [posting guidelines](https://github.com/jeremymccarty/UnrealEngineWorkshop/wiki/Posting-Guidelines) and [posting an issue here](https://github.com/jeremymccarty/UnrealEngineWorkshop/issues).
 
 ## If you did not attend the workshop
-Please take some time to dig through [this content](https://github.com/jeremymccarty/UnrealEngineWorkshop/issues) and utilize the notes in conjunction with the sample projects that have been provided.
+Please take some time to dig through [this content](https://github.com/jeremymccarty/UnrealEngineWorkshop/issues) and utilize the notes in conjunction with the [sample projects](https://github.com/jeremymccarty/UnrealEngineWorkshop) that have been provided.
 
 ## Questions or comments?
 Feel free to contact me via email at jeremymmccarty@gmail.com
